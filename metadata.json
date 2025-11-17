@@ -1,0 +1,6 @@
+{
+    "name": "maximize-convex-hull-area",
+    "entry_point": "maximize_convex_hull_area",
+    "subdomain": "self-repair",
+    "dependencies": {}
+}

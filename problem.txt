@@ -1,0 +1,18 @@
+# problems/2025-11-16-SalmanNMalik-maximize-convex-hull-area/problem.txt
+You are given a list of 2D points `points` where each point is a list of two integers `[x, y]`.  
+Your task is to select a subset of these points (at least 3) such that:
+
+1. The convex hull of the selected points has the **maximum possible area**.
+2. Among all such subsets with maximum area, return the one with the **smallest lexicographical order** when the points are sorted by x then y.
+
+Return the selected points as a list of lists, sorted in lexicographical order.
+
+If fewer than 3 points exist, return an empty list.
+
+Notes:
+- Area is computed using the shoelace formula (exact integer division not required; use float comparison with 1e-9 tolerance).
+- Multiple subsets may have the same maximum area; choose the lexicographically smallest one.
+- Input guarantees -10^9 ≤ x, y ≤ 10^9 and no duplicate points.
+
+def maximize_convex_hull_area(points: list[list[int]]) -> list[list[int]]:
+    pass

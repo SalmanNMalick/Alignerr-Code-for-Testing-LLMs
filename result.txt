@@ -1,0 +1,10 @@
+# problems/2025-11-16-Salman-count-max-freq/test.py
+
+1. The code is for frequency
+2. How will the frequency be calculated
+3. How will the counter work
+4. How will validation work
+5. How will residue be addressed
+6. How will mathematicl operation count no of iterations
+7. Way of error Handling
+8. Early termination technique

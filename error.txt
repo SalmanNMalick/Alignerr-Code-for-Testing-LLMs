@@ -1,0 +1,4 @@
+# problems/2025-11-16-SalmanNMalik-maximize-convex-hull-area/error.txt
+The above code is incorrect and has a runtime error.
+Input: [[0,0],[1,1],[2,0]]
+Error Message: list index out of range
